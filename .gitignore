@@ -10,7 +10,18 @@ lerna-debug.log*
 node_modules
 dist
 dist-ssr
+.vite
 *.local
+
+# AI assistant files
+.claude/
+.codex/
+CLAUDE.md
+Claude.md
+claude.md
+AGENTS.md
+Agents.md
+agents.md
 
 # Editor directories and files
 .vscode/*
